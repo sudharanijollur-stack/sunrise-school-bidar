@@ -1,14 +1,32 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admissions | Sunrise Public School</title><link rel="stylesheet" href="style.css"></head><body>
-<div class="top">Admissions Open for Academic Year 2026-27</div>
+<div class="top">Admissions Open for Academic Year 2026-27 | Nursery to Class 10</div>
 <nav><div class="logo">SUNRISE <span>PUBLIC SCHOOL</span></div><div class="links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="academics.html">Academics</a><a href="gallery.html">Gallery</a><a href="contact.html" class="btn">Admissions</a></div></nav>
-<section class="hero"><h1>Admissions Open</h1><p>Fill the enquiry form and our school office will contact you with complete admission details.</p></section>
-<section class="section"><h2>Admission Enquiry</h2><p class="sub">Academic Year 2026-27</p>
+
+<section class="hero"><h1>Admissions Open 2026-27</h1><p>Give your child a strong foundation with quality education, discipline and personal attention.</p></section>
+
+<section class="section">
+<h2>Admission Process</h2><p class="sub">Simple and transparent admission in 5 steps</p>
+<div class="steps">
+<div class="step"><b>01</b><h3>Enquiry</h3><p>Fill the form below or message us on WhatsApp.</p></div>
+<div class="step"><b>02</b><h3>Campus Visit</h3><p>Visit the school, meet our teachers and see the classrooms.</p></div>
+<div class="step"><b>03</b><h3>Student Interaction</h3><p>A simple interaction for pre-primary and a basic test for higher classes.</p></div>
+<div class="step"><b>04</b><h3>Document Submission</h3><p>Birth certificate, Aadhaar copy, previous report card and passport size photographs.</p></div>
+<div class="step"><b>05</b><h3>Fee Payment</h3><p>Complete the fee payment at the school office and confirm the seat.</p></div>
+</div>
+
+<h2>Admission Enquiry Form</h2><p class="sub">Our office will contact you shortly</p>
 <form onsubmit="sendWhatsApp();return false;">
 <label>Student Name</label><input id="name" required placeholder="Enter student name">
-<label>Class Applying For</label><select id="cls"><option>Nursery</option><option>LKG</option><option>UKG</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option></select>
+<label>Class Applying For</label><select id="cls"><option>Nursery</option><option>LKG</option><option>UKG</option><option>Class 1</option><option>Class 5</option><option>Class 10</option></select>
 <label>Parent Mobile Number</label><input id="mobile" required placeholder="Enter mobile number">
-<label>Message</label><textarea id="msg" placeholder="Any question about fees, transport or timing"></textarea>
-<button>Submit Enquiry on WhatsApp</button></form></section>
-<footer><b>Sunrise Public School, Bidar</b><br>Main Road, Bidar, Karnataka<br>© 2026 Sunrise Public School. All Rights Reserved.</footer>
-<script>function sendWhatsApp(){let t=`Admission Enquiry%0AStudent: ${name.value}%0AClass: ${cls.value}%0AMobile: ${mobile.value}%0AMessage: ${msg.value}`;window.open('https://wa.me/9198XXXXXXXX?text='+t)}</script>
+<label>Message</label><textarea id="msg" placeholder="Question about fees, transport or school timing"></textarea>
+<button>Send Enquiry on WhatsApp</button>
+</form>
+</section>
+
+<footer><b>Sunrise Public School, Bidar</b><br>Main Road, Bidar, Karnataka<br>Office Timing: Monday to Saturday, 9:00 AM to 4:00 PM<br>© 2026 Sunrise Public School. All Rights Reserved.</footer>
+
+<a class="whatsapp" href="https://wa.me/916361023200?text=Hello%20Sir%2FMadam%2C%20I%20want%20admission%20details" target="_blank">WhatsApp Us</a>
+
+<script>function sendWhatsApp(){let t=`Admission Enquiry%0AStudent: ${name.value}%0AClass: ${cls.value}%0AMobile: ${mobile.value}%0AMessage: ${msg.value}`;window.open('https://wa.me/916361023200?text='+t)}</script>
 </body></html>
