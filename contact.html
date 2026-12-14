@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admissions | Sunrise Public School</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="top">Admissions Open for Academic Year 2026-27</div>
+<nav><div class="logo">SUNRISE <span>PUBLIC SCHOOL</span></div><div class="links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="academics.html">Academics</a><a href="gallery.html">Gallery</a><a href="contact.html" class="btn">Admissions</a></div></nav>
+<section class="hero"><h1>Admissions Open</h1><p>Fill the enquiry form and our school office will contact you with complete admission details.</p></section>
+<section class="section"><h2>Admission Enquiry</h2><p class="sub">Academic Year 2026-27</p>
+<form onsubmit="sendWhatsApp();return false;">
+<label>Student Name</label><input id="name" required placeholder="Enter student name">
+<label>Class Applying For</label><select id="cls"><option>Nursery</option><option>LKG</option><option>UKG</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option></select>
+<label>Parent Mobile Number</label><input id="mobile" required placeholder="Enter mobile number">
+<label>Message</label><textarea id="msg" placeholder="Any question about fees, transport or timing"></textarea>
+<button>Submit Enquiry on WhatsApp</button></form></section>
+<footer><b>Sunrise Public School, Bidar</b><br>Main Road, Bidar, Karnataka<br>© 2026 Sunrise Public School. All Rights Reserved.</footer>
+<script>function sendWhatsApp(){let t=`Admission Enquiry%0AStudent: ${name.value}%0AClass: ${cls.value}%0AMobile: ${mobile.value}%0AMessage: ${msg.value}`;window.open('https://wa.me/9198XXXXXXXX?text='+t)}</script>
+</body></html>
